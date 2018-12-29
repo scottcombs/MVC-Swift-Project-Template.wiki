@@ -1,6 +1,8 @@
-After you have your user folder created at: ~/Library/Developer/Xcode/Templates/Project\ Templates 
-See
-you will want to make a folder to bundle your custom Project Templates. For me, I made a folder called NBTemplates.
+After you have your user folder created at: ~/Library/Developer/Xcode/Templates/Project\ Templates ...
+
+See Where are the Project Template Files for more info.
+
+...you will want to make a folder to bundle your custom Project Templates. For me, I made a folder called NBTemplates.
 
 Download the github repository and extract the MVC.xctemplate to the sub-folder you created inside the User Project Templates folder.
 
