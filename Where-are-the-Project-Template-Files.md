@@ -2,13 +2,13 @@
 
 As of Xcode 10, the templates are in 2 sub-directories inside of the Xcode package. Go to Applications/Xcode.app and right-click to Show Package Contents.
 
-For AppleTVOS: /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/Library/Xcode/Templates/
+**For AppleTVOS:** /Applications/Xcode.app/Contents/Developer/Platforms/AppleTVOS.platform/Developer/Library/Xcode/Templates/
 
-For iPhoneOS: /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/Library/Xcode/Templates/
+**For iPhoneOS:** /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/Library/Xcode/Templates/
 
-For WatchOS: /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/Library/Xcode/Templates/
+**For WatchOS:** /Applications/Xcode.app/Contents/Developer/Platforms/WatchOS.platform/Developer/Library/Xcode/Templates/
 
-But For MacOS: /Applications/Xcode.app/Contents/Developer/Library/Xcode/Templates/
+**But For MacOS:** /Applications/Xcode.app/Contents/Developer/Library/Xcode/Templates/
 
 Inside each Templates folder you will find sub-folders, File Templates & Project Templates. We will be concerned with the Project Templates. Specifically, we will be looking at: /Applications/Xcode.app/Contents/Developer/Library/Xcode/Templates/Mac/Application/Cocoa Document-based App.xctemplate because this template closely matches what our Project Template needs to do.
 
