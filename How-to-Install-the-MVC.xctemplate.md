@@ -1,6 +1,6 @@
 After you have your user folder created at: ~/Library/Developer/Xcode/Templates/Project\ Templates ...
 
-See Where are the Project Template Files for more info.
+See [Where are the Project Template Files for more info](https://github.com/scottcombs/MVC-Swift-Project-Template/wiki/Where-are-the-Project-Template-Files).
 
 ...you will want to make a folder to bundle your custom Project Templates. For me, I made a folder called NBTemplates.
 
