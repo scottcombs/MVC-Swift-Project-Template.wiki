@@ -1,4 +1,4 @@
-# Where are the Project Templates and how can I make my own.
+# Where are the Project Templates and how can I make my own?
 
 As of Xcode 10, the templates are in 2 sub-directories inside of the Xcode package. Go to Applications/Xcode.app and right-click to Show Package Contents.
 
